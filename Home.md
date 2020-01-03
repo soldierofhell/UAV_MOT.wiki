@@ -1,7 +1,7 @@
 * MOT
 
 * C++ inference
-* TensorRT
+* TensorRT: PyTorch + ONNYX, Tensorflow + TensorRT, TensorRT
 
 
 * Datasets
