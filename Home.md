@@ -1,5 +1,8 @@
 * MOT
 
+* C++ inference
+* TensorRT
+
 
 * Datasets
 
