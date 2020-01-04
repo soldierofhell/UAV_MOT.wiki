@@ -19,11 +19,9 @@ https://github.com/NVIDIA/TensorRT/tree/release/7.0/samples/opensource/sampleUff
 VisDrone
 
 TX2:
-* Jetpack
+* Jetpack 4.3 (CUDA, TensorRT)
 * ROS
-* CUDA
 * Stereo Camera SDK
-* TensorRT
 
 PC
 * PyTorch
