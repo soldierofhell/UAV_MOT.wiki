@@ -14,7 +14,8 @@ https://github.com/NVIDIA/TensorRT/tree/release/7.0/samples/opensource/sampleUff
 ** DLib
 
 * ROS
-https://github.com/dusty-nv/ros_deep_learning
+1. https://github.com/dusty-nv/ros_deep_learning
+2. Implement Nodelets
 
 
 * Datasets
