@@ -1,11 +1,13 @@
 * MOT
 
-* C++ inference
-* TensorRT: 
+* TensorRT C++: 
 1. PyTorch + ONNYX
 2. Tensorflow + UFF
 
 https://github.com/dusty-nv/jetson-inference
+
+* Other C++ libs:
+** DLib
 
 
 * Datasets
