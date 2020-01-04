@@ -13,6 +13,9 @@ https://github.com/NVIDIA/TensorRT/tree/release/7.0/samples/opensource/sampleUff
 * Other C++ libs:
 ** DLib
 
+* ROS
+https://github.com/dusty-nv/ros_deep_learning
+
 
 * Datasets
 
