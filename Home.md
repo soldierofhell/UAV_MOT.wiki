@@ -6,6 +6,8 @@
 
 https://github.com/dusty-nv/jetson-inference
 
+tensorNet subclass
+
 * Other C++ libs:
 ** DLib
 
