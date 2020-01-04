@@ -5,6 +5,8 @@
 1. PyTorch + ONNYX
 2. Tensorflow + UFF
 
+https://github.com/dusty-nv/jetson-inference
+
 
 * Datasets
 
@@ -14,8 +16,8 @@ TX2:
 * Jetpack
 * ROS
 * CUDA
-* LibTorch
 * Stereo Camera SDK
+* TensorRT
 
 PC
 * PyTorch
