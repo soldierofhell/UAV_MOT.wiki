@@ -38,6 +38,8 @@
 
 * https://github.com/pytorch/vision/tree/master/references/similarity
 
+* https://github.com/ultralytics/yolov3 - YOLOv3 ONNX
+
 ### Tensorflow 2
 
 * https://github.com/zzh8829/yolov3-tf2
