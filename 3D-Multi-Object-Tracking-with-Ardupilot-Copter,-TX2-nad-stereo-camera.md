@@ -62,6 +62,8 @@ https://github.com/daquexian/onnx-simplifier
 
 3. ONNX -> TensorRT
 
+https://github.com/onnx/onnx-tensorrt
+
 https://docs.nvidia.com/deeplearning/sdk/tensorrt-developer-guide/index.html#import_onnx_c
 
 ### Tensorflow + UFF
