@@ -22,6 +22,10 @@ https://github.com/NVIDIA/TensorRT/tree/release/7.0/samples/opensource/sampleUff
 * ROS
 1. https://github.com/dusty-nv/ros_deep_learning
 2. Implement Nodelets
+3. MAVROS: https://dev.px4.io/v1.9.0/en/ros/mavros_installation.html
+4. Stereo camera wrappers
+4.1. Realsense D435: https://github.com/IntelRealSense/realsense-ros
+4.2. ZED Stereo: https://github.com/stereolabs/zed-ros-wrapper
 
 
 
