@@ -60,6 +60,10 @@ pip install onnx onnxruntime
 
 https://github.com/daquexian/onnx-simplifier
 
+3. ONNX -> TensorRT
+
+https://docs.nvidia.com/deeplearning/sdk/tensorrt-developer-guide/index.html#import_onnx_c
+
 ### Tensorflow + UFF
 https://www.tensorflow.org/versions/r2.1/api_docs/python/tf/experimental/tensorrt/Converter
 
