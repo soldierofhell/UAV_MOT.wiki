@@ -30,11 +30,11 @@
 
 ### Pytorch
 
-* https://github.com/Qidian213/deep_sort_yolov3
+* https://github.com/Qidian213/deep_sort_yolov3 - Deep SORT + YOLOv3
 
-* https://github.com/kimyoon-young/centerNet-deep-sort
+* https://github.com/kimyoon-young/centerNet-deep-sort - Deep SORT + CenterNet
 
-* https://github.com/Zhongdao/Towards-Realtime-MOT
+* https://github.com/Zhongdao/Towards-Realtime-MOT - YOLOv3 with combined Detection and REID
 
 * https://github.com/pytorch/vision/tree/master/references/similarity
 
