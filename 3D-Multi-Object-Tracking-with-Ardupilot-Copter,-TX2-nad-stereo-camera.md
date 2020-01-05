@@ -29,6 +29,8 @@
 ### Pytorch
 
 
+
+
 ### Tensorflow 2
 
 * https://github.com/zzh8829/yolov3-tf2
@@ -40,8 +42,25 @@ https://docs.nvidia.com/deeplearning/sdk/tensorrt-developer-guide/index.html
 
 INT8 precision
 
-1. PyTorch + ONNYX
-2. Tensorflow + UFF
+### PyTorch + ONNYX
+
+0. onnx installation
+
+* docker
+
+* pip
+
+pip install onnx onnxruntime
+
+* git
+
+1. torch.onnx.export()
+
+2. onnx-simplifier
+
+https://github.com/daquexian/onnx-simplifier
+
+### Tensorflow + UFF
 https://www.tensorflow.org/versions/r2.1/api_docs/python/tf/experimental/tensorrt/Converter
 
 https://github.com/dusty-nv/jetson-inference
