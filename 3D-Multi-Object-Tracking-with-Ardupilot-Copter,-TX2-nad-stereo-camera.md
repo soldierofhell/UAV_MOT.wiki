@@ -100,6 +100,8 @@ https://ardupilot.org/dev/docs/sitl-with-airsim.html
 
 https://discuss.ardupilot.org/t/gsoc-2019-airsim-simulator-support-for-ardupilot-sitl/42890
 
+https://discuss.ardupilot.org/t/airsim-multiple-arducopter-sitl-mavros/49613/4
+
 ### ROS C++ wrapper
 
 https://github.com/microsoft/AirSim/tree/master/ros/src/airsim_ros_pkgs
