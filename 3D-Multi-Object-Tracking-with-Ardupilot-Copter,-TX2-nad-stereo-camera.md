@@ -2,25 +2,24 @@
 
 ## Multi Object Tracking
 
-Simple Online and Realtime Tracking with a Deep Association Metric: https://arxiv.org/abs/1703.07402
-
-Towards Real-Time Multi-Object Tracking: https://arxiv.org/abs/1909.12605
+* [Simple Online and Realtime Tracking with a Deep Association Metric](https://arxiv.org/abs/1703.07402)
+* [Towards Real-Time Multi-Object Tracking](https://arxiv.org/abs/1909.12605)
 
 ## Object Detection models
 
-YOLOv3: https://arxiv.org/abs/1804.02767
-
-CenterNet (DLA or Resnet): https://arxiv.org/abs/1904.07850
+* [YOLOv3](https://arxiv.org/abs/1804.02767)
+* [CenterNet (DLA or Resnet)](https://arxiv.org/abs/1904.07850)
 
 ## UAV specific
 
-Object detection on aerial imagery using CenterNet: https://arxiv.org/abs/1908.08244
+* [Object detection on aerial imagery using CenterNet](https://arxiv.org/abs/1908.08244)
+* [VisDrone-MOT2019: The Vision Meets DroneMultiple Object Tracking Challenge Results](http://openaccess.thecvf.com/content_ICCVW_2019/papers/VISDrone/Wen_VisDrone-MOT2019_The_Vision_Meets_Drone_Multiple_Object_Tracking_Challenge_Results_ICCVW_2019_paper.pdf)
 
 # Datasets
 
 ## MOT
 
-VisDrone: http://www.aiskyeye.com/
+* [VisDrone MOT](http://www.aiskyeye.com/)
 
 # Implementation
 
