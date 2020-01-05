@@ -1,10 +1,22 @@
 # 3D Multi Object Tracking with Ardupilot Copter, TX2 nad stereo camera
 
-* Multi Object Tracking
+## Papers
+
+### Multi Object Tracking
 
 Simple Online and Realtime Tracking with a Deep Association Metric: https://arxiv.org/abs/1703.07402
 
 Towards Real-Time Multi-Object Tracking: https://arxiv.org/abs/1909.12605
+
+### Object Detection models
+
+YOLOv3: https://arxiv.org/abs/1804.02767
+
+CenterNet (DLA or Resnet): https://arxiv.org/abs/1904.07850
+
+### UAV specific
+
+Object detection on aerial imagery using CenterNet: https://arxiv.org/abs/1908.08244
 
 * MOT datasets
 VisDrone: http://www.aiskyeye.com/
