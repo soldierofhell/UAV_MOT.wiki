@@ -1,6 +1,9 @@
 3D Multi Object Tracking with Ardupilot Copter, TX2 nad stereo camera
 
-* MOT
+* Multi Object Tracking
+
+* MOT datasets
+VisDrone: http://www.aiskyeye.com/
 
 * TensorRT C++: 
 1. PyTorch + ONNYX
@@ -20,9 +23,7 @@ https://github.com/NVIDIA/TensorRT/tree/release/7.0/samples/opensource/sampleUff
 2. Implement Nodelets
 
 
-* Datasets
 
-VisDrone
 
 TX2:
 * Jetpack 4.3 (CUDA, TensorRT)
