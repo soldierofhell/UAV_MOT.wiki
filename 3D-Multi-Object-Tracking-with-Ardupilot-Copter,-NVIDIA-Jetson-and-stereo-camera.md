@@ -34,6 +34,8 @@
 
 * https://github.com/kimyoon-young/centerNet-deep-sort
 
+* https://github.com/Zhongdao/Towards-Realtime-MOT
+
 * https://github.com/pytorch/vision/tree/master/references/similarity
 
 ### Tensorflow 2
