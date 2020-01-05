@@ -43,8 +43,17 @@ https://github.com/NVIDIA/TensorRT/tree/release/7.0/samples/opensource/sampleUff
 4.1. Realsense D435: https://github.com/IntelRealSense/realsense-ros
 4.2. ZED Stereo: https://github.com/stereolabs/zed-ros-wrapper
 
+## AirSim Simulation
 
+### Ardupilot integration
 
+https://ardupilot.org/dev/docs/sitl-with-airsim.html
+
+https://discuss.ardupilot.org/t/gsoc-2019-airsim-simulator-support-for-ardupilot-sitl/42890
+
+### ROS C++ wrapper
+
+https://github.com/microsoft/AirSim/tree/master/ros/src/airsim_ros_pkgs
 
 TX2:
 * Jetpack 4.3 (CUDA, TensorRT)
