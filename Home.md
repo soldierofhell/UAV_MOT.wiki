@@ -9,6 +9,7 @@ VisDrone: http://www.aiskyeye.com/
 * TensorRT C++: 
 1. PyTorch + ONNYX
 2. Tensorflow + UFF
+https://www.tensorflow.org/versions/r2.1/api_docs/python/tf/experimental/tensorrt/Converter
 
 https://github.com/dusty-nv/jetson-inference
 
