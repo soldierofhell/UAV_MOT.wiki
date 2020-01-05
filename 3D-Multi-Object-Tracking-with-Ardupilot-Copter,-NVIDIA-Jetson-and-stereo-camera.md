@@ -120,6 +120,10 @@ https://github.com/microsoft/AirSim/tree/master/ros/src/airsim_ros_pkgs
 
 ## NVIDIA Jetson
 
+### TX2
+
+### Xavier NX
+
 https://developer.nvidia.com/embedded/jetson-xavier-nx
 
 # Installation
