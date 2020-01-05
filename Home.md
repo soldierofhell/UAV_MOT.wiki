@@ -1,3 +1,5 @@
+3D Multi Object Tracking with Ardupilot Copter, TX2 nad stereo camera
+
 * MOT
 
 * TensorRT C++: 
