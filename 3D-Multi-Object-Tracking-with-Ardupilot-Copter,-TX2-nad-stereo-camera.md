@@ -24,6 +24,16 @@
 
 # Implementation
 
+## Object Detection and Tracking
+
+### Pytorch
+
+
+### Tensorflow 2
+
+* https://github.com/zzh8829/yolov3-tf2
+* https://github.com/xuannianz/keras-CenterNet
+
 ## TensorRT C++:
 
 INT8 precision
