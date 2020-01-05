@@ -75,6 +75,12 @@ tensorNet subclass
 
 https://github.com/NVIDIA/TensorRT/tree/release/7.0/samples/opensource/sampleUffSSD
 
+### Serialization
+
+Must be done on Jetson
+
+https://docs.nvidia.com/deeplearning/sdk/tensorrt-developer-guide/index.html#serial_model_c
+
 ## DLib
 ### Kalman Filter / Particle Filter
 
