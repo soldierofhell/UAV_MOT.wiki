@@ -36,6 +36,8 @@
 
 ## TensorRT C++:
 
+https://docs.nvidia.com/deeplearning/sdk/tensorrt-developer-guide/index.html
+
 INT8 precision
 
 1. PyTorch + ONNYX
