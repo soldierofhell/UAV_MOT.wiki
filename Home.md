@@ -1,6 +1,7 @@
-3D Multi Object Tracking with Ardupilot Copter, TX2 nad stereo camera
+# 3D Multi Object Tracking with Ardupilot Copter, TX2 nad stereo camera
 
 * Multi Object Tracking
+Simple Online and Realtime Tracking with a Deep Association Metric: https://arxiv.org/abs/1703.07402
 
 * MOT datasets
 VisDrone: http://www.aiskyeye.com/
