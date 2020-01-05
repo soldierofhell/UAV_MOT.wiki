@@ -1,27 +1,30 @@
-# 3D Multi Object Tracking with Ardupilot Copter, TX2 nad stereo camera
+# Papers
 
-## Papers
-
-### Multi Object Tracking
+## Multi Object Tracking
 
 Simple Online and Realtime Tracking with a Deep Association Metric: https://arxiv.org/abs/1703.07402
 
 Towards Real-Time Multi-Object Tracking: https://arxiv.org/abs/1909.12605
 
-### Object Detection models
+## Object Detection models
 
 YOLOv3: https://arxiv.org/abs/1804.02767
 
 CenterNet (DLA or Resnet): https://arxiv.org/abs/1904.07850
 
-### UAV specific
+## UAV specific
 
 Object detection on aerial imagery using CenterNet: https://arxiv.org/abs/1908.08244
 
-* MOT datasets
+# Datasets
+
+## MOT
+
 VisDrone: http://www.aiskyeye.com/
 
-* TensorRT C++: 
+# Implementation
+
+## TensorRT C++: 
 1. PyTorch + ONNYX
 2. Tensorflow + UFF
 https://www.tensorflow.org/versions/r2.1/api_docs/python/tf/experimental/tensorrt/Converter
@@ -32,10 +35,16 @@ tensorNet subclass
 
 https://github.com/NVIDIA/TensorRT/tree/release/7.0/samples/opensource/sampleUffSSD
 
-* Other C++ libs:
-** DLib
+## DLib
+### Kalman Filter / Particle Filter
 
-* ROS
+http://dlib.net/algorithms.html#kalman_filter
+
+### Optimization
+
+http://dlib.net/optimization.html#max_cost_assignment
+
+## ROS
 1. https://github.com/dusty-nv/ros_deep_learning
 2. Implement Nodelets
 3. MAVROS: https://dev.px4.io/v1.9.0/en/ros/mavros_installation.html
