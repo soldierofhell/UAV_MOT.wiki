@@ -30,7 +30,11 @@
 
 ### Pytorch
 
-https://github.com/pytorch/vision/tree/master/references/similarity
+* https://github.com/Qidian213/deep_sort_yolov3
+
+* https://github.com/kimyoon-young/centerNet-deep-sort
+
+* https://github.com/pytorch/vision/tree/master/references/similarity
 
 ### Tensorflow 2
 
