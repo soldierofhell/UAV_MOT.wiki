@@ -77,6 +77,14 @@ https://discuss.ardupilot.org/t/gsoc-2019-airsim-simulator-support-for-ardupilot
 
 https://github.com/microsoft/AirSim/tree/master/ros/src/airsim_ros_pkgs
 
+# Hardware
+
+## NVIDIA Jetson
+
+https://developer.nvidia.com/embedded/jetson-xavier-nx
+
+# Installation
+
 TX2:
 * Jetpack 4.3 (CUDA, TensorRT)
 * ROS
