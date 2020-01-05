@@ -10,6 +10,8 @@
 * [YOLOv3](https://arxiv.org/abs/1804.02767)
 * [CenterNet (DLA or Resnet)](https://arxiv.org/abs/1904.07850)
 
+## REID models
+
 ## UAV specific
 
 * [Object detection on aerial imagery using CenterNet](https://arxiv.org/abs/1908.08244)
@@ -24,12 +26,11 @@
 
 # Implementation
 
-## Object Detection and Tracking
+## Object Detection, REID and Tracking
 
 ### Pytorch
 
-
-
+https://github.com/pytorch/vision/tree/master/references/similarity
 
 ### Tensorflow 2
 
