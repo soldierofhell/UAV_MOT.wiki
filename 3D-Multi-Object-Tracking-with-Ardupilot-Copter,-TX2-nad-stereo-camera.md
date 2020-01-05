@@ -94,6 +94,8 @@ http://dlib.net/optimization.html#max_cost_assignment
 
 # AirSim Simulation
 
+AirSim Stereo Camera -> ROS MOT -> MAVROS -> AirSim Ardupilot SITL
+
 ### Ardupilot integration
 
 https://ardupilot.org/dev/docs/sitl-with-airsim.html
