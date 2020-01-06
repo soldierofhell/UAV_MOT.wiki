@@ -27,6 +27,17 @@
 
 * [VisDrone MOT](http://www.aiskyeye.com/)
 
+# Projects
+
+* https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0225092
+
+* https://github.com/ArduPilot/redtail
+
+* https://discuss.ardupilot.org/t/indoor-autonomous-flight-with-arducopter-ros-and-aruco-boards-detection/34699
+
+
+
+
 # Implementation
 
 ## Object Detection, REID and Tracking
