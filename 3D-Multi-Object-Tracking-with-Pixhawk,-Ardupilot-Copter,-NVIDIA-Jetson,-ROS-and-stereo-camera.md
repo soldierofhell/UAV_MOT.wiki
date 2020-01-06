@@ -12,6 +12,8 @@
 
 ## REID models
 
+[In Defense of the Triplet Loss for Person Re-Identification](https://arxiv.org/abs/1703.07737)
+
 ## UAV specific
 
 * [Object detection on aerial imagery using CenterNet](https://arxiv.org/abs/1908.08244)
