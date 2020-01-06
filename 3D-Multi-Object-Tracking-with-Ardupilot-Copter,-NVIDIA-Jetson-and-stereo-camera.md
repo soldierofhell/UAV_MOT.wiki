@@ -40,6 +40,8 @@
 
 * https://github.com/ultralytics/yolov3 - YOLOv3 ONNX
 
+* https://github.com/xingyizhou/CenterNet - CenterNet
+
 ### Tensorflow 2
 
 * https://github.com/zzh8829/yolov3-tf2
