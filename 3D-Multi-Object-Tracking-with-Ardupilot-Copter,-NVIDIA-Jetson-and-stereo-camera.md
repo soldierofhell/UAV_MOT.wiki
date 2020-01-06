@@ -36,7 +36,7 @@
 
 * https://github.com/Zhongdao/Towards-Realtime-MOT - YOLOv3 with combined Detection and REID
 
-* https://github.com/pytorch/vision/tree/master/references/similarity
+* https://github.com/pytorch/vision/tree/master/references/similarity - REID
 
 * https://github.com/ultralytics/yolov3 - YOLOv3 ONNX
 
