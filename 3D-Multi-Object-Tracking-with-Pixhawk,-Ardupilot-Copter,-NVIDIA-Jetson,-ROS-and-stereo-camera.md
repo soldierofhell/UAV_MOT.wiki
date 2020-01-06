@@ -109,6 +109,12 @@ http://dlib.net/optimization.html#max_cost_assignment
 4.1. Realsense D435: https://github.com/IntelRealSense/realsense-ros
 4.2. ZED Stereo: https://github.com/stereolabs/zed-ros-wrapper
 
+## Other
+
+### NVIDIA DeepStrem
+
+https://developer.nvidia.com/deepstream-sdk
+
 # Navigation
 
 # AirSim Simulation
