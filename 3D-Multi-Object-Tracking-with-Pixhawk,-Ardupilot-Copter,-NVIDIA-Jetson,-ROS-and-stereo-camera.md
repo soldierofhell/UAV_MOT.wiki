@@ -111,6 +111,10 @@ http://dlib.net/optimization.html#max_cost_assignment
 
 ## Other
 
+### OpenKAI
+
+https://github.com/yankailab/OpenKAI - 
+
 ### NVIDIA DeepStrem
 
 https://developer.nvidia.com/deepstream-sdk
