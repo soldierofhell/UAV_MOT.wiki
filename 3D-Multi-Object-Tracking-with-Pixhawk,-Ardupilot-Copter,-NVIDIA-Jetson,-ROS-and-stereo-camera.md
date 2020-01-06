@@ -12,7 +12,8 @@
 
 ## REID models
 
-[In Defense of the Triplet Loss for Person Re-Identification](https://arxiv.org/abs/1703.07737)
+* [In Defense of the Triplet Loss for Person Re-Identification](https://arxiv.org/abs/1703.07737)
+* [Triplet Loss and Online Triplet Mining in TensorFlow](https://omoindrot.github.io/triplet-loss)
 
 ## UAV specific
 
