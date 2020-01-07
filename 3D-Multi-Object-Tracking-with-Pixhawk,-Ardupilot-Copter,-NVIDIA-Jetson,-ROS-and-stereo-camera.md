@@ -20,6 +20,8 @@
 * [Object detection on aerial imagery using CenterNet](https://arxiv.org/abs/1908.08244)
 * [VisDrone-MOT2019: The Vision Meets DroneMultiple Object Tracking Challenge Results](http://openaccess.thecvf.com/content_ICCVW_2019/papers/VISDrone/Wen_VisDrone-MOT2019_The_Vision_Meets_Drone_Multiple_Object_Tracking_Challenge_Results_ICCVW_2019_paper.pdf)
 * [Eye in the Sky: Drone-Based Object Tracking and 3DLocalization](https://arxiv.org/abs/1910.08259)
+* [Super accurate low latency object detection
+on a surveillance UAV](https://arxiv.org/abs/1904.02024)
 
 # Datasets
 
