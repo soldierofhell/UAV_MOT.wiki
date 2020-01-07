@@ -36,10 +36,7 @@
 * 
 [QuadCopter Object Tracking on a budget](https://discuss.ardupilot.org/t/quadcopter-object-tracking-on-a-budget/18147) - OpenMV + RPi0 + OpenCV + DroneKit
 
-* https://discuss.ardupilot.org/t/indoor-autonomous-flight-with-arducopter-ros-and-aruco-boards-detection/34699
-
-
-
+* [Indoor autonomous flight with Arducopter, ROS and Aruco Boards Detection](https://discuss.ardupilot.org/t/indoor-autonomous-flight-with-arducopter-ros-and-aruco-boards-detection/34699)
 
 # Implementation
 
