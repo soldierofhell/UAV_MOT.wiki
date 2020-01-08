@@ -30,6 +30,7 @@ on a surveillance UAV](https://arxiv.org/abs/1904.02024)
 * [VisDrone MOT](http://www.aiskyeye.com/)
 * [UAV123](https://ivul.kaust.edu.sa/Pages/Dataset-UAV123.aspx)
 *  [UAVDT](https://sites.google.com/site/daviddo0323/projects/uavdt)
+*  [SDD](http://cvgl.stanford.edu/projects/uav_data/)
 
 # Projects
 
