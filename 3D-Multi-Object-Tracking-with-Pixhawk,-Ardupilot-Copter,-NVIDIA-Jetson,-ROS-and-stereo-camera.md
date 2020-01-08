@@ -28,6 +28,7 @@ on a surveillance UAV](https://arxiv.org/abs/1904.02024)
 ## MOT
 
 * [VisDrone MOT](http://www.aiskyeye.com/)
+*  [UAVDT](https://sites.google.com/site/daviddo0323/projects/uavdt)
 
 # Projects
 
