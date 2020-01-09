@@ -140,6 +140,12 @@ https://developer.nvidia.com/deepstream-sdk
 
 # Navigation
 
+## PID Controller
+
+https://github.com/ArduPilot/ardupilot/tree/master/libraries/PID
+
+https://github.com/yankailab/OpenKAI/tree/master/src/Control
+
 # AirSim Simulation
 
 AirSim Stereo Camera -> ROS MOT -> MAVROS -> AirSim Ardupilot SITL
