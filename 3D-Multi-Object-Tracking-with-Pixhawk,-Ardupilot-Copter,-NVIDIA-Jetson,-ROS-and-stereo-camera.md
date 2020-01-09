@@ -146,6 +146,8 @@ https://github.com/ArduPilot/ardupilot/tree/master/libraries/PID
 
 https://github.com/yankailab/OpenKAI/tree/master/src/Control
 
+https://github.com/yans0ng/Venom-ROS/tree/master/venom_offb/include/venom_offb
+
 # AirSim Simulation
 
 AirSim Stereo Camera -> ROS MOT -> MAVROS -> AirSim Ardupilot SITL
