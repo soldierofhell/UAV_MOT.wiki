@@ -148,6 +148,11 @@ https://github.com/yankailab/OpenKAI/tree/master/src/Control
 
 https://github.com/yans0ng/Venom-ROS/tree/master/venom_offb/include/venom_offb
 
+# Reinforcement learning
+
+## https://github.com/kshitiz38/autonomous_drone_for_tracking
+## https://github.com/microsoft/AirSim/blob/master/docs/reinforcement_learning.md#rl-with-quadrotor
+
 # AirSim Simulation
 
 AirSim Stereo Camera -> ROS MOT -> MAVROS -> AirSim Ardupilot SITL
